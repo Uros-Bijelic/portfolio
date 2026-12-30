@@ -119,7 +119,7 @@ export default function LandingPage() {
               Featured Projects
             </p>
             <h2 className="mt-3 text-2xl font-semibold tracking-[-0.05em] sm:text-3xl md:text-5xl">
-              Two flagship builds, each with its own detail page.
+              Three flagship builds, each with its own detail page.
             </h2>
           </div>
           <Link href="/contact" className="rounded-full px-4 py-2 text-sm  chip">

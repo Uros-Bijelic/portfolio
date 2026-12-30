@@ -97,4 +97,12 @@ export const featuredProjects = [
     image: '/assets/images/dev-today-desk-mob.svg',
     tag: 'Content Platform',
   },
+  {
+    href: '/projects/buns',
+    title: 'Buns',
+    summary:
+      'A bilingual website for a premium bakery brand, with a product showcase, scroll animations, and an email contact form, built with Next.js, TypeScript, Tailwind CSS, Server Actions, and Resend.',
+    image: '/assets/images/buns-desk-mob.png',
+    tag: 'Brand Website',
+  },
 ];
